@@ -17,7 +17,7 @@ return {
 
       -- En la rama nueva, el highlighting lo enciende Neovim (no el plugin)
       vim.api.nvim_create_autocmd("FileType", {
-        pattern = { "lua", "vim", "bash", "markdown", "json", "dosini" },
+        pattern = { "lua", "vim", "sh", "markdown", "json", "dosini" },
         callback = function() vim.treesitter.start() end,
       })
 
