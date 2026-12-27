@@ -9,8 +9,8 @@ exec --no-startup-id light-locker --no-late-locking
 exec --no-startup-id nm-applet
 exec --no-startup-id feh --bg-fill /home/minishaolin/Pictures/wall/05.jpg
 exec --no-startup-id picom --config ~/.config/picom/picom.conf 
-exec --no-startup-id sh -c "sleep 1; xinput set-prop "10" "libinput Natural Scrolling Enabled" 1'
-exec --no-startup-id sh -c "sleep 1; xinput set-prop "10" "libinput Accel Speed" 0.2'
+exec --no-startup-id sh -c 'sleep 1; xinput set-prop "10" "libinput Natural Scrolling Enabled" 1'
+exec --no-startup-id sh -c 'sleep 1; xinput set-prop "10" "libinput Accel Speed" 0.2'
 exec --no-startup-id gnome-keyring-daemon --start --components=secrets
 exec --no-startup-id xfsettingsd
 exec --no-startup-id nm-applet
